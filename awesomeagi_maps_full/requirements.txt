@@ -1,0 +1,8 @@
+langchain>=0.2.0
+langgraph>=0.2.14
+chromadb>=0.5.5
+sentence-transformers>=2.7.0
+selenium>=4.23.0
+pydantic>=2.7.0
+streamlit>=1.32.0
+pandas>=2.2.0
